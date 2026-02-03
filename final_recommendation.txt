@@ -1,0 +1,12 @@
+
+A/B Testing Final Recommendation
+
+Control Conversion Rate: 0.114
+Test Conversion Rate: 0.144
+p-value: 0.04845
+
+Decision:
+The Test campaign shows a statistically significant improvement over Control.
+
+Business Recommendation:
+If this uplift is consistent, roll out the Test marketing strategy to all users.
